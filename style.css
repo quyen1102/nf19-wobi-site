@@ -137,3 +137,6 @@ footer a { display: grid; align-items: center; min-height: 44px; text-decoration
 .in-app :is(.bar, footer, .skip, h1) { display: none }
 .in-app .page { padding-top: 8px }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } * { transition: none !important } }
+
+/* The page follows the text size chosen in iOS. Every size above is in rem, so the root is enough. */
+html.in-app { font: -apple-system-body }

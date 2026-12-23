@@ -133,6 +133,7 @@ footer a { display: grid; align-items: center; min-height: 44px; text-decoration
   .trust { grid-template-columns: 1fr }
   .trust img { width: 150px }
 }
-/* Inside the app the app draws its own bar. */
-.in-app :is(.bar, footer, .skip) { display: none }
+/* Inside the app the app draws its own bar and title. */
+.in-app :is(.bar, footer, .skip, h1) { display: none }
+.in-app .page { padding-top: 8px }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } * { transition: none !important } }

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://quyen1102.github.io/wobi-site/sitemap.xml
+Sitemap: https://quyen1102.github.io/nf19-wobi-site/sitemap.xml
